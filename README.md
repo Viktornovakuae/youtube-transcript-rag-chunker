@@ -1,6 +1,6 @@
 # YouTube Transcript & Chapters -> Semantic RAG Chunker API
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-FF9900?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/viktornovakuae/youtube-transcript-rag-chunker)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-FF9900?style=for-the-badge&logo=apify&logoColor=white)](https://apify.com/viktornovakuae/youtube-transcript-rag-chunker?fpr=1q038u)
 [![MCP Ready](https://img.shields.io/badge/MCP-Ready-38BDF8?style=for-the-badge)](https://mcp.apify.com/?tools=viktornovakuae/youtube-transcript-rag-chunker)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](./LICENSE)
 
@@ -33,6 +33,6 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```
 
 ## Related Workflows & Docs
-- **Run live in browser (Free demo included):** https://apify.com/viktornovakuae/youtube-transcript-rag-chunker
+- **Run live in browser (Free demo included):** https://apify.com/viktornovakuae/youtube-transcript-rag-chunker?fpr=1q038u
 - **n8n & Make.com Templates:** https://github.com/Viktornovakuae/apify-b2b-ai-n8n-actors
 - **Tutorial:** https://dev.to/viktornovakuae/how-to-feed-clean-youtube-transcripts-live-b2b-data-into-ai-agents-mcp-n8n-apify-5662
